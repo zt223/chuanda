@@ -1,0 +1,7 @@
+{
+  "name": "无颜简汇虚拟搭配师",
+  "description": "A bilingual fashion assistant that generates outfit ideas from a single clothing item using Gemini 2.5 Flash Image. 上传单品，一键生成搭配方案。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
